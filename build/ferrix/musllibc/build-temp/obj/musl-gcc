@@ -1,0 +1,2 @@
+#!/bin/sh
+exec "${REALGCC:-/usr/bin/gcc}" "$@" -specs "/home/enexis/felixos/build/ferrix/musllibc/build-temp/stage/lib/musl-gcc.specs"

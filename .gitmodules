@@ -1,0 +1,24 @@
+[submodule "burmalda"]
+	path = burmalda
+	url = https://github.com/pindOS-Project/burmalda
+[submodule "ferrix-init"]
+	path = ferrix-init
+	url = https://github.com/pindOS-Project/ferrix-init
+[submodule "seL4"]
+	path = seL4
+	url = https://github.com/pindOS-Project/seL4
+[submodule "ferrixutils"]
+	path = ferrixutils
+	url = https://github.com/pindOS-Project/ferrixutils
+[submodule "musllibc"]
+	path = musllibc
+	url = https://github.com/pindOS-Project/musllibc
+[submodule "sel4runtime"]
+	path = sel4runtime
+	url = https://github.com/pindOS-Project/sel4runtime
+[submodule "seL4_tools"]
+	path = seL4_tools
+	url = https://github.com/pindOS-Project/seL4_tools
+[submodule "dinit"]
+	path = dinit
+	url = https://github.com/davmac314/dinit

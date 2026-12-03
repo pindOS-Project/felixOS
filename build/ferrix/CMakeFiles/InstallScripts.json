@@ -1,0 +1,14 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/enexis/felixos/build/ferrix/cmake_install.cmake",
+		"/home/enexis/felixos/build/ferrix/kernel/cmake_install.cmake",
+		"/home/enexis/felixos/build/ferrix/elfloader-tool/cmake_install.cmake",
+		"/home/enexis/felixos/build/ferrix/libsel4/cmake_install.cmake",
+		"/home/enexis/felixos/build/ferrix/musllibc/cmake_install.cmake",
+		"/home/enexis/felixos/build/ferrix/sel4runtime/cmake_install.cmake",
+		"/home/enexis/felixos/build/ferrix/burmalda/cmake_install.cmake",
+		"/home/enexis/felixos/build/ferrix/ferrix-init/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

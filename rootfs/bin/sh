@@ -1,0 +1,6 @@
+#!/bin/sh
+echo "[rootfs] /bin/sh stub is running"
+while true; do
+    echo "[rootfs] bootstrap shell alive"
+    sleep 5
+done
