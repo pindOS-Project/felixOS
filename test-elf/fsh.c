@@ -337,7 +337,12 @@ static void execute_line(void)
 
 void _start(void)
 {
-    out_str("\nfsh: Ferrix shell (type 'help')\n");
+    /* Message of the day, shown on every shell start (including dinit
+     * service restarts).  Kept in sync with ramfs-src/etc/motd. */
+    out_str("\n===========================\n"
+            "Welcome to felixOS!\n"
+            "===========================\n\n");
+    out_str("fsh: Ferrix shell (type 'help')\n");
     line_len = 0;
 
     for (;;) {
